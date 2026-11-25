@@ -1,0 +1,58 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+    padding: 15px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
+
+button {
+    background-color: plum;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Table Styling */
+
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+    padding: 12px;
+    border: 2px solid black;
+}
+
+td {
+    color: rgb(13, 12, 12);
+    padding: 10px;
+    border: 2px solid rgb(8, 8, 8);
+}
+
+tr:nth-child(even) {
+    background-color: rgb(224, 255, 242);
+}
+
+tr:hover {
+    background-color: rgb(164, 144, 238);
+}

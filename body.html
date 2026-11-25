@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Layout</title>
+    <style>
+        /* Reset and body setup */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            height: 100vh;
+        }
+
+        /* BODY – flex-direction: column */
+        body {
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            padding: 10px;
+            gap: 10px;
+        }
+
+        /* Top iframe styling */
+        .top-frame {
+            height: 25%[cite: 1];
+            background-color: #e2ecf8;
+            border: 1px solid #d0e1f9;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #0f172a;
+        }
+
+        /* DIV – flex-direction: row (default) */
+        .bottom-container {
+            flex: 1;
+            display: flex;
+            flex-direction: row; /* default, but good to make explicit */
+            background-color: #fef3c7;
+            border: 1px solid #fde68a;
+            border-radius: 6px;
+            padding: 10px;
+            gap: 10px;
+        }
+
+        /* Left iframe styling */
+        .left-frame {
+            width: 30%[cite: 1];
+            background-color: #fefce8;
+            border: 1px solid #fef08a;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #1e293b;
+        }
+
+        /* Right iframe styling */
+        .right-frame {
+            width: 70%[cite: 1];
+            background-color: #dcfce7;
+            border: 1px solid #bbf7d0;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #1e293b;
+        }
+
+        /* Typography inside frames */
+        .title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top iframe section -->
+    <div class="top-frame">
+        <div class="title">Top iframe</div>
+        <div class="subtitle">25% height</div>
+    </div>
+
+    <!-- DIV container with row direction -->
+    <div class="bottom-container">
+        <!-- Left iframe section -->
+        <div class="left-frame">
+            <div class="title">Left iframe</div>
+            <div class="subtitle">30%</div>
+        </div>
+
+        <!-- Right iframe section -->
+        <div class="right-frame">
+            <div class="title">Right iframe</div>
+            <div class="subtitle">70%</div>
+        </div>
+    </div>
+
+</body>
+</html>
